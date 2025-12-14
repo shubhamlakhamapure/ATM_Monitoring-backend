@@ -1,0 +1,6 @@
+@ATMMonitoring.WebApp_HostAddress = http://localhost:5018
+
+GET {{ATMMonitoring.WebApp_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

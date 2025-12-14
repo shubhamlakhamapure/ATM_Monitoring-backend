@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="ATMMonitoring.Data/ATMMonitoring.Data.csproj" />
+  <Project Path="ATMMonitoring.Models/ATMMonitoring.Models.csproj" />
+  <Project Path="ATMMonitoring.Utility/ATMMonitoring.Utility.csproj" />
+  <Project Path="ATMMonitoring.WebApp/ATMMonitoring.WebApp.csproj" />
+</Solution>
